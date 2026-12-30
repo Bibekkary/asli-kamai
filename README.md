@@ -51,7 +51,7 @@ Sample shifts are labelled in the app and can be cleared from the banner or from
 You need Node.js 24.
 
 ```bash
-git clone https://github.com/Bibekkary/asli-kamai.git
+git clone https://github.com/ishaanryu/asli-kamai.git
 cd asli-kamai
 npm ci
 npm run dev
